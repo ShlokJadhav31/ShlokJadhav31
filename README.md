@@ -1,19 +1,19 @@
-<h1 align="center">Hi 👋, I'm Shlok Jadhav</h1>
+<h1 align="center">Hi, I'm Shlok Jadhav</h1>
 <h3 align="center">Aspiring Data Analyst | MERN Stack Developer | Electronics & Computer Engineering Student</h3>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Electronics & Computer Engineering Student
-- 📊 Passionate about Data Analytics and Business Intelligence
-- 📈 Building data-driven projects using Python, SQL, Excel, and Power BI
-- 💻 Experienced in Full-Stack Web Development using the MERN Stack
-- 🎯 Aspiring Data Analyst passionate about transforming data into actionable business insights
+- Electronics & Computer Engineering Student
+- Passionate about Data Analytics and Business Intelligence
+- Building data-driven projects using Python, SQL, Excel, and Power BI
+- Experienced in Full-Stack Web Development using the MERN Stack
+- Aspiring Data Analyst passionate about transforming data into actionable business insights
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -44,26 +44,26 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 📊 Blinkit Sales Dashboard
+### Blinkit Sales Dashboard
 Power BI dashboard analyzing sales, customers and outlet performance.
 
-### 👨‍💼 HR Analytics Dashboard
+### HR Analytics Dashboard
 Interactive dashboard for employee attrition analysis and HR insights.
 
-### 🏠 Airbnb Clone
+### Airbnb Clone
 Full-stack MERN web application inspired by Airbnb.
 
-### 📈 Zerodha Clone
+### Zerodha Clone
 Stock trading platform built using the MERN stack.
 
 ---
 
-## 📫 Connect with Me
+## Connect with Me
 
-- 💼 LinkedIn: https://linkedin.com/in/shlok-jadhav
-- 📧 Email: shloksjadhav2005@gmail.com
+- LinkedIn: https://linkedin.com/in/shlok-jadhav
+- Email: shloksjadhav2005@gmail.com
 
 ---
 
