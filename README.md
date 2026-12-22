@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shlok%20Jadhav&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20DAnalyst&descSize=18&descAlignY=58" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shlok%20Jadhav&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst&descSize=18&descAlignY=58" alt="header" />
 
   <a href="https://github.com/ShlokJadhav31">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&lines=Data+Analytics+and+Business+Intelligence;Python+%7C+SQL+%7C+PowerBI;Transforming+Data+into+meaningful+insights" alt="Typing SVG" />
