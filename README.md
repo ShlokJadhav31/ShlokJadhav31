@@ -1,6 +1,15 @@
-<h1 align="center">Hi, I'm Shlok Jadhav</h1>
-<h3 align="center">Aspiring Data Analyst | MERN Stack Developer | Electronics & Computer Engineering Student</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shlok%20Jadhav&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20DAnalyst&descSize=18&descAlignY=58" alt="header" />
 
+  <a href="https://github.com/ShlokJadhav31">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&lines=Data+Analytics+and+Business+Intelligence;Python+%7C+SQL+%7C+PowerBI;Transforming+Data+into+meaningful+insights" alt="Typing SVG" />
+  </a>
+  <br/><br/>
+
+  <a href=""><img src="https://img.shields.io/badge/Portfolio-203a43?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shlok-jadhav/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shloksjadhav2005@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</div>
 ---
 
 ## About Me
@@ -68,3 +77,5 @@ Stock trading platform built using the MERN stack.
 ---
 
 ⭐ Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
