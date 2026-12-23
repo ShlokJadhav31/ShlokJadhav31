@@ -77,6 +77,6 @@ Stock trading platform built using the MERN stack.
 
 ---
 
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile!
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
